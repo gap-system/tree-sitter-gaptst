@@ -227,3 +227,15 @@ gap> a:=2;
 
 gap> a:=2;
 2
+
+------------
+
+(test_file
+  (comment)
+  (test_case
+    (input_line)
+    (output_line))
+  (comment)
+  (test_case
+    (input_line)
+    (output_line)))
